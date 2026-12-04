@@ -4,8 +4,12 @@ All notable changes to this package are documented here. The format follows [Kee
 
 ## Unreleased
 
-- dompdf's `download` and `stream` quote the file name in `Content-Disposition` only when Symfony's `HeaderUtils::makeDisposition` does: `attachment; filename=invoice.pdf`, not `attachment; filename="invoice.pdf"`.
-- A `dejavu` feature that bundles DejaVu Sans regular and bold, the fonts dompdf ships, so `font-family: DejaVu Sans` and non-Latin text work without embedding a font.
+## 0.3.0 — 2026-12-04
+
+- Requires laravel-rust 0.2 (`laravel-rust = "0.2"`). The crate declares no migrations, so `migrations!` moving to module level needs no change here; see the [laravel-rust upgrade guide](https://github.com/laravel/rust-framework/blob/v0.2.0/docs/upgrade.md) for the application side. Thanks @MElkmeshi, #5.
+- dompdf's `download` and `stream` quote the file name in `Content-Disposition` only when Symfony's `HeaderUtils::makeDisposition` does: `attachment; filename=invoice.pdf`, not `attachment; filename="invoice.pdf"`. Thanks @MElkmeshi, #3.
+- A `dejavu` feature that bundles DejaVu Sans regular and bold, the fonts dompdf ships, so `font-family: DejaVu Sans` and non-Latin text work without embedding a font. Thanks @MElkmeshi, #4.
+- Dependencies: base64 0.23, sha1 0.11.
 
 ## 0.2.0 — 2026-12-02
 
