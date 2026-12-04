@@ -17,7 +17,7 @@ dejavu = []
 
 [dependencies]
 laravel-rust = { version = ">=0.1.4, <1", default-features = false }
-base64 = "0.22"
+base64 = "0.23"
 deunicode = "1"
 printpdf = { version = "0.13", default-features = false, features = ["html", "png", "jpeg", "gif"] }
 hex = "0.4"
