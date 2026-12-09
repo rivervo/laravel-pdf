@@ -4,6 +4,10 @@ All notable changes to this package are documented here. The format follows [Kee
 
 ## Unreleased
 
+## 0.4.0 — 2026-12-09
+
+- Requires laravel-rust 0.3 (`laravel-rust = "0.3"`; unified database API without sqlx, CSRF mismatches answered with 403). The crate uses none of the changed APIs; see the [laravel-rust upgrade guide](https://github.com/laravel/rust-framework/blob/v0.3.0/docs/upgrade.md) for the application side. Thanks @MElkmeshi, #6.
+
 ## 0.3.0 — 2026-12-04
 
 - Requires laravel-rust 0.2 (`laravel-rust = "0.2"`). The crate declares no migrations, so `migrations!` moving to module level needs no change here; see the [laravel-rust upgrade guide](https://github.com/laravel/rust-framework/blob/v0.2.0/docs/upgrade.md) for the application side. Thanks @MElkmeshi, #5.

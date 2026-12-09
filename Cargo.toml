@@ -1,6 +1,6 @@
 [package]
 name = "laravel-pdf"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 rust-version = "1.99"
 license = "MIT"
@@ -16,7 +16,7 @@ default = []
 dejavu = []
 
 [dependencies]
-laravel-rust = { version = ">=0.2, <1", default-features = false }
+laravel-rust = { version = "0.3", default-features = false }
 base64 = "0.23"
 deunicode = "1"
 printpdf = { version = "0.13", default-features = false, features = ["html", "png", "jpeg", "gif"] }
@@ -28,4 +28,4 @@ serde_json = "1"
 thiserror = "2"
 
 [dev-dependencies]
-laravel-rust = { version = ">=0.2, <1", default-features = false, features = ["minijinja"] }
+laravel-rust = { version = "0.3", default-features = false, features = ["minijinja"] }
