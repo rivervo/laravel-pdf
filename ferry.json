@@ -1,0 +1,13 @@
+{
+  "ports": "spatie/laravel-pdf",
+  "parity": "partial",
+  "missing": [
+    "Tagged (accessible) PDFs (tagged())",
+    "Document outline from headings (documentOutline())",
+    "JavaScript in views and waitUntilReady()",
+    "Custom response headers (headers())",
+    "Browsershot, Cloudflare and Gotenberg drivers (withBrowsershot(), onLambda())",
+    "dompdf engine options (setOption(), setOptions(): dpi, font_dir, enable_remote, enable_php, ...)",
+    "dompdf setWarnings() and getDomPDF()"
+  ]
+}
