@@ -147,7 +147,7 @@ async fn invoices_are_saved(app: Application) -> laravel::Result<()> {
 
 ## What HTML and CSS the engine supports
 
-printpdf 0.13 lays out HTML and CSS with its own engine, in Rust. It is meant for documents such as invoices, receipts, reports and letters: headings, paragraphs, lists, tables and inline styles for fonts, sizes and colors, flowing over several pages. Fonts you embed with `.with_font("DejaVu Sans", bytes)` are used by `font-family`; with the `dejavu` feature, `DejaVu Sans` (regular and bold) is there without embedding it, and a font you embed under that name wins. Check your templates with it, as support for individual CSS properties is narrower than a browser's.
+printpdf 0.14 lays out HTML and CSS with its own engine, in Rust. It is meant for documents such as invoices, receipts, reports and letters: headings, paragraphs, lists, tables and inline styles for fonts, sizes and colors, flowing over several pages. Fonts you embed with `.with_font("DejaVu Sans", bytes)` are used by `font-family`; with the `dejavu` feature, `DejaVu Sans` (regular and bold) is there without embedding it, and a font you embed under that name wins. Check your templates with it, as support for individual CSS properties is narrower than a browser's.
 
 It doesn't run JavaScript, and it doesn't support everything Chromium (spatie's Browsershot driver) or dompdf does. Keep PDF views simple and table-based, as you would for dompdf. For example:
 
